@@ -1,0 +1,16 @@
+{
+  "$schema": "https://raw.githubusercontent.com/cloudflare/workers-sdk/main/packages/wrangler/config-schema.json",
+  "name": "stamp-worker",
+  "main": "src/index.ts",
+  "compatibility_date": "2024-12-30",
+  "compatibility_flags": ["nodejs_compat"],
+
+  // Default (test) environment
+  "vars": {
+    "AGENT_ID": "IIKGJFZF6DDR6M3R7X1DRPC90V",
+    "AGENT_VERSION": "0.1.0"
+  }
+
+  // Secrets (set via `wrangler secret put`):
+  // - ARKE_AGENT_KEY: Your agent API key (ak_...)
+}

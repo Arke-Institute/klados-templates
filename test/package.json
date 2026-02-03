@@ -1,0 +1,13 @@
+{
+  "name": "klados-templates-test",
+  "version": "0.1.0",
+  "description": "E2E tests for klados templates",
+  "type": "module",
+  "scripts": {
+    "test:stamp": "npx tsx e2e-stamp.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0",
+    "typescript": "^5.7.2"
+  }
+}
